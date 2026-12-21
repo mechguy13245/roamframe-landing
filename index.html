@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalliop Labs — Travel &amp; Technology Marketing Agency</title>
+  <meta name="description" content="Kalliop Labs is a marketing studio for travel and technology brands. Explore our approach to audience research, short-form video, launch campaigns and destination guides.">
+  <meta property="og:site_name" content="Kalliop Labs">
+  <meta property="og:title" content="Kalliop Labs — Made to move you.">
+  <meta property="og:description" content="Audience research, short-form video and launch campaigns for travel and technology brands.">
+  <meta property="og:image" content="https://roamframe-landing.vercel.app/assets/coast.webp">
+  <link rel="canonical" href="https://roamframe-landing.vercel.app/">
+  <link rel="icon" href="/assets/mark.svg">
+  <link rel="preload" as="font" href="/assets/dm-sans.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/site.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="spark" viewBox="0 0 32 32"><path d="M16 0v32M0 16h32M4.7 4.7l22.6 22.6M4.7 27.3 27.3 4.7" stroke-width="5"/></symbol>
+  </svg>
+  <a class="skip" href="#work">Skip to work</a>
+  <header>
+    <a class="brand" href="#home" aria-label="Kalliop Labs home"><img src="/assets/mark.svg" width="40" height="36" alt="">Kalliop Labs</a>
+    <nav id="navigation" aria-label="Main">
+      <a href="#work">Work</a><a href="#services">Services</a><a href="#studio">Studio</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="pill dark" href="#contact">Plan a campaign <svg class="out"><use href="#arrow"/></svg></a>
+    <button id="menu" aria-controls="navigation" aria-expanded="false" aria-label="Toggle menu"><span></span><span></span></button>
+  </header>
+  <main>
+    <section id="home" aria-label="Kalliop Labs" class="hero">
+      <div class="scenes" aria-hidden="true">
+        <img class="active" alt="" src="/assets/coast.webp" fetchpriority="high">
+        <img alt="" src="/assets/sprint.webp" fetchpriority="low">
+        <img alt="" src="/assets/japan.webp" fetchpriority="low">
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i>Travel &amp; technology marketing</p>
+        <h1>Made to<br><em>move you.</em></h1>
+        <p class="intro">We help travel and technology brands turn audience research into campaigns that earn bookings, signups and repeat visits.</p>
+        <a class="pill coral" href="#work">Explore our work <svg class="down"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="controls">
+        <button aria-label="Previous photograph" data-step="-1"><svg class="left"><use href="#arrow"/></svg></button>
+        <button aria-label="Next photograph" data-step="1"><svg><use href="#arrow"/></svg></button>
+        <span id="count">01</span><span class="track"><span></span></span>03
+        <span id="caption" aria-live="polite"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Amalfi Coast, Italy</span></span>
+      </div>
+    </section>
+    <section class="block" id="work">
+      <div class="work-heading">
+        <h2><svg class="spark"><use href="#spark"/></svg>Selected <em>work</em></h2>
+        <p>Sample campaigns for travel and technology brands</p>
+      </div>
+      <div class="projects">
+        <article>
+          <button aria-haspopup="dialog" data-project="kyoto">
+            <span class="photo"><img src="/assets/japan.webp" alt="Pagoda and Mount Fuji at sunrise" loading="lazy"></span>
+            <span class="project-title">Kyoto Trails <svg class="out"><use href="#arrow"/></svg></span>
+            <span>Destination marketing · Travel film</span>
+          </button>
+          <dialog id="kyoto" aria-label="Kyoto Trails campaign">
+            <img src="/assets/japan.webp" alt="">
+            <div class="brief"><p class="eyebrow">Kyoto Trails · Concept campaign</p>
+              <h3>Your first morning in Kyoto</h3>
+              <p>Someone planning a first trip to Japan may have a dozen saved places and no idea what fits into a day. Give them one morning they can picture.</p>
+              <h4>The campaign</h4><p>Build a destination campaign around a film that follows one Kyoto walking route from sunrise to breakfast. A downloadable itinerary and a series of short travel guides give viewers a reason to save the route or book a guided walk.</p>
+              <h4>What we’d measure</h4><p>Itinerary saves and enquiries about guided walks.</p>
+            </div>
+          </dialog>
+        </article>
+        <article>
+          <button aria-haspopup="dialog" data-project="pilot">
+            <span class="photo"><img src="/assets/sprint.webp" alt="Runner in cobalt blue on a sunlit track" loading="lazy"></span>
+            <span class="project-title">PocketPilot <svg class="out"><use href="#arrow"/></svg></span>
+            <span>App launch · Short-form video</span>
+          </button>
+          <dialog id="pilot" aria-label="PocketPilot campaign">
+            <img src="/assets/sprint.webp" alt="">
+            <div class="brief"><p class="eyebrow">PocketPilot · Concept campaign</p>
+              <h3>Make time for the run</h3>
+              <p>A productivity app needs to show what a better schedule feels like. Our opening shot is a runner leaving work in time to catch the light.</p>
+              <h4>The campaign</h4><p>Review scheduling complaints to find three moments the app can improve. Turn each one into a short demonstration for the launch campaign, with a landing page that lets visitors see how the workflow would fit their day.</p>
+              <h4>What we’d measure</h4><p>Which video leads more new users to schedule their first recurring activity.</p>
+            </div>
+          </dialog>
+        </article>
+        <article>
+          <button aria-haspopup="dialog" data-project="orbit">
+            <span class="photo"><img src="/assets/orbit.webp" alt="Reflective interlocking rings suspended above water" loading="lazy"></span>
+            <span class="project-title">OrbitLedger <svg class="out"><use href="#arrow"/></svg></span>
+            <span>Technology · Brand strategy</span>
+          </button>
+          <dialog id="orbit" aria-label="OrbitLedger campaign">
+            <img src="/assets/orbit.webp" alt="">
+            <div class="brief"><p class="eyebrow">OrbitLedger · Concept campaign</p>
+              <h3>A launch developers can evaluate</h3>
+              <p>A payment infrastructure launch needs to answer the questions an engineering team asks before trying an integration. How does a transaction move through the platform, and how much work will it take to get started?</p>
+              <h4>The campaign</h4><p>Translate the product documentation into a launch page, an animated transaction walkthrough and a short onboarding sequence. Use the same example transaction across all three so developers can follow it from the first impression to the integration guide.</p>
+              <h4>What we’d measure</h4><p>Visits to the integration guide and signups for a technical demo.</p>
+            </div>
+          </dialog>
+        </article>
+      </div>
+    </section>
+    <section class="block split" id="services">
+      <h2>What we <em>do</em></h2>
+      <div class="rows">
+        <details open><summary>Audience research</summary><p>We read reviews, interview customers and compare competitors. You get a brief with the questions buyers ask, the language they use and three ideas to test.</p></details>
+        <details><summary>Brand &amp; campaign strategy</summary><p>We define who the campaign should reach, what they should remember and where they should go next. We turn that into a creative direction, a channel plan and a launch calendar.</p></details>
+        <details><summary>Short-form video</summary><p>From the first line of a script to the final cut, we produce vertical films, narrated explainers and product demos for Reels, Shorts and TikTok.</p></details>
+        <details><summary>Destination marketing</summary><p>We build itinerary-led campaigns for tour operators and hospitality teams. A trip guide, a series of local stories and a booking page give travellers a route from inspiration to enquiry.</p></details>
+        <details><summary>Social &amp; paid media</summary><p>We plan weekly posts, run paid tests and compare results against bookings, signups or qualified leads. Each report explains what to change in the next round.</p></details>
+      </div>
+    </section>
+    <section class="block split studio" id="studio">
+      <h2>How we <em>work.</em></h2>
+      <div class="rows">
+        <details open><summary>Agree on a goal</summary><p>We start with the audience you need to reach and the action you want them to take. You get a brief with the deliverables, timeline and measures of success.</p></details>
+        <details><summary>Review the creative</summary><p>We bring you a campaign concept, sample scripts and a channel plan. Your team approves the direction before we produce the full set of assets.</p></details>
+        <details><summary>Launch and learn</summary><p>We publish the campaign, track the agreed results and share what we would repeat, change or test next.</p></details>
+      </div>
+    </section>
+    <section class="block split" id="faq">
+      <h2>Good <em>questions.</em></h2>
+      <div class="rows">
+        <details><summary>Who is Kalliop Labs for?</summary><p>Travel operators, hospitality teams and technology companies launching an app, introducing a destination or looking for a fresh angle on an existing product.</p></details>
+        <details><summary>Can we start with one project?</summary><p>Yes. A research brief, a short video series or a single launch campaign can stand alone. Ongoing social and creative work can run on a monthly retainer.</p></details>
+        <details><summary>How much should we budget?</summary><p>Illustrative monthly budgets start at $1,499 for a focused channel, $3,499 for a multichannel campaign and $6,999 for ongoing production and testing. Media spend and third-party services are separate. Your final quote depends on the scope and production schedule.</p></details>
+        <details><summary>What should we include in a brief?</summary><p>Tell us what you sell, who you want to reach, when you want to launch and what you want people to do. A link to your current site helps.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer id="contact" class="block">
+    <p class="eyebrow"><i></i>Plan a campaign</p>
+    <h2>Where <em>next?</em></h2>
+    <a class="pill dark" href="/assets/project-brief.txt" download>Download the project brief <svg class="down"><use href="#arrow"/></svg></a>
+    <div class="end"><span>Kalliop Labs</span><a href="#home">Back to top ↑</a></div>
+  </footer>
+  <template id="close"><form method="dialog"><button class="close" aria-label="Close brief">×</button></form></template>
+</body>
+</html>
